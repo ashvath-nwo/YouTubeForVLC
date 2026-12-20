@@ -1,69 +1,183 @@
-# YouTube Loader for VLC Media Player
-Plays YouTube videos in VLC without sacrificing storage space. (Only for Windows)
-#
-It automatically installs dependencies when ran for first time.
-#
-AND it do not eat storage!1!1!11!(not that much.)
-# 
-Python for Windows 7/2008 R2 mod by https://github.com/adang1345/
-#
-Mod link https://github.com/adang1345/PythonVista/
-# NEWS
-New update YTForVLC version 2.1 is available! Go ahead and update your batch file now!
-#
-On YTForVLC 1.6 and higher, Open options and select Update Batch script or main engine whatever
-# Requirements
-# VLC Versions
-VLC x86 or x64 or arm64
-# Regular Versions
-**Windows Vista SP2 or higher or windows compatible with arm64.**
-# Server versions
-**Windows Server 2008 SP2 and Higher or Windows Server compatible with arm64**
-# 
-# Note for Older Windows 
-_Note: On Windows Vista SP2, Windows Server 2008 SP2, Windows 7 SP1, and Windows Server 2008 R2 SP1, update KB2533623 must be installed for Python to run. Ensure that your computer is up-to-date via Windows Update._
-#
-as said on https://github.com/adang1345/PythonVista
-#
-and NO, i386(32 bit) is NOT supported!
-# Added support for old Windows (Windows 10 1709 to Windows Vista SP2)
-Yes, its official. Added automatic setup for Windows Vista SP2 and higher
-# Preview 
-Menu
-<img width="1476" height="753" alt="image" src="https://github.com/user-attachments/assets/59dde81c-4c66-48f5-a73f-7db5c8f67149" />
-Play URL
-<img width="1471" height="746" alt="image" src="https://github.com/user-attachments/assets/66c16229-0bb5-4495-b494-dfb4a2b15c1a" />
-Search Video
-<img width="1476" height="755" alt="image" src="https://github.com/user-attachments/assets/2a568d1b-c68f-4413-a0c2-44d463d1f879" />
-With Video Searched
-<img width="1475" height="742" alt="image" src="https://github.com/user-attachments/assets/88bc9c0a-47b2-43e8-b401-d81123c21950" />
-Options
-<img width="1472" height="748" alt="image" src="https://github.com/user-attachments/assets/c2a2bf2a-f389-46f4-a9f8-a1739d5052cf" />
-**What's new?**
-Added Automatic setup for Older Windows(Really)
-#
-Now need python on the system
-# How do I check if Python is installed on my system?
-Follow these steps
-#
-Open Run Prompt (by windows+r)
-<img width="448" height="266" alt="image" src="https://github.com/user-attachments/assets/5cd17723-862d-43b5-803d-754e797ce25d" />
-# 
-Type CMD and press enter
-#
-Now type "python"
-<img width="1481" height="747" alt="image" src="https://github.com/user-attachments/assets/0f25162e-e2f3-4bb7-8e1b-abe5915106ad" />
-# 
-I have already installed Python on my System
-# 
-If it says its not recognized as a internal or external command, install Python
-Windows 10 and higher
-#
+# ▶ YouTube For VLC
+
+### Play YouTube videos directly in VLC Media Player — without downloading the entire video!
+
+A lightweight Windows batch-based YouTube loader for VLC Media Player. Search, select, and play YouTube videos directly in VLC without sacrificing your storage space.
+
+**No unnecessary downloads. No massive video files. Just stream and enjoy!**
+
+---
+
+## ✨ Features
+
+- ▶ **Direct Playback** — Play YouTube videos directly in VLC.
+- 🔍 **Video Search** — Search YouTube videos from the built-in menu.
+- 🎥 **High Resolution Support** — Supports up to 4K (2160p) and 2K (1440p), depending on video availability.
+- 🔊 **Audio Support** — Extract audio streams for VLC playback.
+- ⚙️ **Automatic Setup** — Automatically installs required dependencies on first launch.
+- 💾 **Storage Friendly** — No need to download entire videos.
+- 🖥️ **Legacy Windows Support** — Designed to work on Windows Vista SP2 and newer.
+- 🔄 **Batch Script Updater** — Update the batch script through the built-in Options menu.
+
+---
+
+## 🖥️ Compatibility
+
+### Windows Client
+
+Windows Vista SP2 or higher.
+
+### Windows Server
+
+Windows Server 2008 SP2 or higher.
+
+### VLC Media Player
+
+Supported architectures:
+- x86
+- x64
+- ARM64
+
+**Important:** i386 (32-bit Windows operating systems) is NOT supported.
+
+---
+
+## 🐍 Python Requirements
+
+Python is required to run YouTube For VLC.
+
+### Windows 10 and newer
+
+Download Python from:
+
 https://www.python.org/downloads/windows/
-# 
-Windows Vista SP2 and Higher
+
+### Windows Vista SP2 and newer
+
+For older Windows versions, use the modified Python distribution maintained by [adang1345](https://github.com/adang1345/).
+
+**PythonVista:**  
+https://github.com/adang1345/PythonVista/
+
+**Downloads:**  
 https://github.com/adang1345/PythonVista/releases/latest
 
+### Older Windows compatibility note
 
+On the following operating systems, Windows update KB2533623 must be installed for Python to run:
 
+- Windows Vista SP2
+- Windows Server 2008 SP2
+- Windows 7 SP1
+- Windows Server 2008 R2 SP1
 
+Make sure the required Windows update is installed.
+
+Reference: [PythonVista documentation](https://github.com/adang1345/PythonVista/)
+
+---
+
+## 📸 Preview
+
+### Main Menu
+
+<img width="1476" height="753" alt="Main Menu" src="https://github.com/user-attachments/assets/59dde81c-4c66-48f5-a73f-7db5c8f67149" />
+
+### Play URL
+
+<img width="1471" height="746" alt="Play URL" src="https://github.com/user-attachments/assets/66c16229-0bb5-4495-b494-dfb4a2b15c1a" />
+
+### Search Videos
+
+<img width="1476" height="755" alt="Search Video" src="https://github.com/user-attachments/assets/2a568d1b-c68f-4413-a0c2-44d463d1f879" />
+
+### Search Results
+
+<img width="1475" height="742" alt="Search Results" src="https://github.com/user-attachments/assets/88bc9c0a-47b2-43e8-b401-d81123c21950" />
+
+### Options
+
+<img width="1472" height="748" alt="Options" src="https://github.com/user-attachments/assets/c2a2bf2a-f389-46f4-a9f8-a1739d5052cf" />
+
+---
+
+## 🚀 Installation
+
+1. Download the latest version from the Releases section.
+2. Extract the downloaded files.
+3. Make sure VLC Media Player is installed.
+4. Launch the main batch file.
+5. On first launch, YouTube For VLC automatically sets up the required dependencies.
+6. Start searching and playing YouTube videos!
+
+---
+
+## 🐍 How to check whether Python is installed
+
+### Step 1: Open Run
+
+Press `Windows + R`.
+
+<img width="448" height="266" alt="Run Prompt" src="https://github.com/user-attachments/assets/5cd17723-862d-43b5-803d-754e797ce25d" />
+
+### Step 2: Open CMD
+
+Type `cmd` and press Enter.
+
+### Step 3: Check Python
+
+Enter:
+
+```cmd
+python
+```
+
+<img width="1481" height="747" alt="Python CMD" src="https://github.com/user-attachments/assets/0f25162e-e2f3-4bb7-8e1b-abe5915106ad" />
+
+If Python starts successfully, you're ready!
+
+If Windows reports that Python is not recognized as an internal or external command, install the appropriate Python distribution using the links above.
+
+---
+
+## 📰 Latest News
+
+### YouTube For VLC v2.2
+
+Check the [latest GitHub Release](https://github.com/ashvath-nwo/YouTubeForVLC/releases/latest) for the newest version and improvements.
+
+For users running YouTube For VLC 1.6 or higher:
+
+1. Open the **Options** menu.
+2. Select **Update Batch Script** or the available main engine update option.
+3. Follow the on-screen instructions.
+
+---
+
+## 📋 Changelog
+
+### v2.1
+- Added 4K (2160p) video support.
+- Added 2K (1440p) video support.
+- Improved video playback compatibility.
+
+For detailed release notes, visit [GitHub Releases](https://github.com/ashvath-nwo/YouTubeForVLC/releases).
+---
+
+## 🙏 Credits
+
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — YouTube video extraction.
+- [Deno](https://deno.com/) — JavaScript runtime.
+- [PythonVista](https://github.com/adang1345/PythonVista/) — Modified Python builds for legacy Windows.
+
+---
+
+## 📜 License
+
+See the repository's LICENSE file for licensing information.
+
+---
+
+**Made for VLC. Built for Windows. Designed to save storage.**
+
+⭐ If you like this project, consider giving it a star!
