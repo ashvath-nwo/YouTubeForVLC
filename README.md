@@ -9,7 +9,7 @@ Python for Windows 7/2008 R2 mod by https://github.com/adang1345/
 #
 Mod link https://github.com/adang1345/PythonVista/
 # NEWS
-New update YTForVLC version 2.0 is available! Go ahead and update your batch file now!
+New update YTForVLC version 2.1 is available! Go ahead and update your batch file now!
 #
 On YTForVLC 1.6 and higher, Open options and select Update Batch script or main engine whatever
 # Requirements
