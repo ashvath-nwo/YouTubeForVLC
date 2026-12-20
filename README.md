@@ -80,11 +80,13 @@ Reference: [PythonVista documentation](https://github.com/adang1345/PythonVista/
 
 ### Main Menu
 
-<img width="1476" height="753" alt="Main Menu" src="https://github.com/user-attachments/assets/59dde81c-4c66-48f5-a73f-7db5c8f67149" />
+<img width="1480" height="763" alt="image" src="https://github.com/user-attachments/assets/be0f7364-a86e-4a16-a7da-93d5d373370f" />
+
 
 ### Play URL
 
-<img width="1471" height="746" alt="Play URL" src="https://github.com/user-attachments/assets/66c16229-0bb5-4495-b494-dfb4a2b15c1a" />
+<img width="1472" height="752" alt="image" src="https://github.com/user-attachments/assets/820aad6b-bbf3-43e4-85ff-332e7810a0d9" />
+
 
 ### Search Videos
 
@@ -96,7 +98,8 @@ Reference: [PythonVista documentation](https://github.com/adang1345/PythonVista/
 
 ### Options
 
-<img width="1472" height="748" alt="Options" src="https://github.com/user-attachments/assets/c2a2bf2a-f389-46f4-a9f8-a1739d5052cf" />
+<img width="1472" height="757" alt="image" src="https://github.com/user-attachments/assets/d2332d09-ca9f-4246-b8e7-663ecbfb4de5" />
+
 
 ---
 
