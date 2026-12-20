@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YouTube for VLC — Play YouTube videos in VLC on Windows</title>
+  <meta name="description" content="YouTube for VLC is a Windows helper for searching YouTube videos and playing them directly in VLC Media Player, with high-resolution options where available.">
+  <meta name="keywords" content="YouTube for VLC, YouTube VLC Windows, play YouTube in VLC, yt-dlp VLC, VLC YouTube player, 4K YouTube VLC, 2160p VLC">
+  <meta name="author" content="ashvath-nwo">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="F1R-EmkQthuZgnMlR77mmZ9-4D0TeoymY53ZLngO9mE">
+  <meta name="google-site-verification" content="_odnT9BHjRY8az6sHwylMf4pZAaujcZV8YMNkIFn3hE">
+  <link rel="canonical" href="https://ashvath-nwo.github.io/YouTubeForVLC/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="YouTube for VLC">
+  <meta property="og:description" content="Search YouTube and play videos directly in VLC on Windows.">
+  <meta property="og:url" content="https://ashvath-nwo.github.io/YouTubeForVLC/">
+  <meta name="theme-color" content="#111827">
+  <style>
+    :root { color-scheme: dark; --bg:#0b1020; --panel:#151d31; --text:#eef2ff; --muted:#aab5cc; --accent:#ff7657; --line:#29344d; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; background:radial-gradient(ellipse at top,#1b2946 0,#0b1020 55%); color:var(--text); }
+    a { color:#ffb19d; }
+    .wrap { width:min(980px,calc(100% - 36px)); margin:auto; }
+    header { padding:76px 0 52px; text-align:center; }
+    .tag { display:inline-block; border:1px solid #70483f; color:#ffb19d; border-radius:999px; padding:5px 13px; font-size:13px; letter-spacing:.04em; }
+    h1 { font-size:clamp(2.5rem,7vw,5rem); line-height:1.04; letter-spacing:-.055em; margin:22px 0 18px; }
+    h1 span { color:var(--accent); }
+    .lead { max-width:690px; margin:0 auto; color:var(--muted); font-size:1.15rem; }
+    .actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:30px; }
+    .button { display:inline-block; padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:700; background:var(--accent); color:#1b1110; }
+    .button.secondary { background:transparent; border:1px solid var(--line); color:var(--text); }
+    main { padding:10px 0 70px; }
+    section { margin:24px 0; padding:28px; background:rgba(21,29,49,.88); border:1px solid var(--line); border-radius:18px; }
+    h2 { margin:0 0 14px; font-size:1.55rem; }
+    p { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
+    .card { padding:18px; border:1px solid var(--line); border-radius:13px; background:#10182a; }
+    .card h3 { margin:0 0 7px; font-size:1.05rem; }
+    .card p { margin:0; font-size:.95rem; }
+    ol { color:var(--muted); padding-left:22px; }
+    footer { border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:.9rem; text-align:center; }
+    @media(max-width:560px) { header { padding-top:52px; } section { padding:21px; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <span class="tag">A Windows project by ashvath-nwo</span>
+    <h1>YouTube <span>for VLC</span></h1>
+    <p class="lead">Search for YouTube videos and play them directly in VLC Media Player, with selectable video quality and high-resolution streams when available.</p>
+    <div class="actions">
+      <a class="button" href="https://github.com/ashvath-nwo/YouTubeForVLC/releases">Download / Releases</a>
+      <a class="button secondary" href="https://github.com/ashvath-nwo/YouTubeForVLC">View source on GitHub</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>What is YouTube for VLC?</h2>
+      <p>YouTube for VLC is a Windows-focused helper project that connects YouTube video discovery and stream extraction with VLC Media Player playback. It uses supporting tools to find and resolve streams that VLC can play.</p>
+    </section>
+    <section>
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="card"><h3>YouTube search</h3><p>Find videos and choose what you want to play.</p></div>
+        <div class="card"><h3>Direct VLC playback</h3><p>Open the selected YouTube stream in VLC Media Player.</p></div>
+        <div class="card"><h3>High-resolution options</h3><p>Includes 1440p and 2160p quality options when supported by the video and available formats.</p></div>
+        <div class="card"><h3>Dependency checks</h3><p>Checks for required components and helps prepare the tools used by the project.</p></div>
+      </div>
+    </section>
+    <section>
+      <h2>Getting started</h2>
+      <ol>
+        <li>Install a compatible version of VLC Media Player.</li>
+        <li>Visit the <a href="https://github.com/ashvath-nwo/YouTubeForVLC/releases">GitHub Releases</a> page.</li>
+        <li>Download the latest available release and follow the included instructions.</li>
+      </ol>
+      <p>Check the repository README and release notes for current requirements, compatibility details, and troubleshooting guidance.</p>
+    </section>
+    <section>
+      <h2>Project links</h2>
+      <p><a href="https://github.com/ashvath-nwo/YouTubeForVLC">Source code</a> ·
+         <a href="https://github.com/ashvath-nwo/YouTubeForVLC/releases">Releases</a> ·
+         <a href="https://github.com/ashvath-nwo/YouTubeForVLC/issues">Report an issue</a></p>
+    </section>
+  </main>
+  <footer class="wrap">YouTube for VLC is an independent community project and is not affiliated with YouTube or VideoLAN.</footer>
+</body>
+</html>
