@@ -34,11 +34,11 @@ Windows Server 2008 SP2 or higher.
 ### VLC Media Player
 
 Supported architectures:
+- x86
 - x64
 - ARM64
-
-**Important:** i386 (32-bit Windows operating systems) is NOT supported.
-
+Now i386 is supported because of skip deno check for older windows than windows 10 in new release
+just note you need the i386 release of Python
 ---
 
 ## 🐍 Python Requirements
