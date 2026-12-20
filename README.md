@@ -34,7 +34,6 @@ Windows Server 2008 SP2 or higher.
 ### VLC Media Player
 
 Supported architectures:
-- x86
 - x64
 - ARM64
 
