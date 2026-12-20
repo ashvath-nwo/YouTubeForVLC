@@ -144,7 +144,7 @@ If Windows reports that Python is not recognized as an internal or external comm
 
 ## 📰 Latest News
 
-### YouTube For VLC v2.2
+### YouTube For VLC v2.1
 
 Check the [latest GitHub Release](https://github.com/ashvath-nwo/YouTubeForVLC/releases/latest) for the newest version and improvements.
 
