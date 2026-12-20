@@ -33,7 +33,7 @@ try:
 
     if latest != CURRENT_VERSION:
         print()
-        print(" [UPDATE] New version available!")
+        print(" [UPDATE] New version available! Update now in Options!")
         print()
         print("What's new in", name)
         print("--------------------------------------------")
